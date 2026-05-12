@@ -1,0 +1,86 @@
+---
+title: "Playing Microwave Man — Download, Flathub, or Browser"
+description: "Get Microwave Man running in minutes: download a native binary for Windows, Linux, or macOS, install from Flathub, or play instantly in your browser."
+keywords: ["microwave man", "download", "flathub", "flatpak", "web", "browser", "install", "play"]
+---
+
+There are three ways to play Microwave Man depending on your platform and preference. You can grab a native binary from GitHub Releases, install through Flathub on Linux, or open the web version directly in your browser without downloading anything at all.
+
+<Tabs>
+  <Tab title="Download">
+    Pre-built binaries for Windows, Linux, and macOS are published on the [GitHub Releases page](https://github.com/TitledGames/Microwave-Man/releases). Each release includes all platform exports alongside release notes.
+
+    <Steps>
+      <Step title="Open the releases page">
+        Navigate to [github.com/TitledGames/Microwave-Man/releases](https://github.com/TitledGames/Microwave-Man/releases) and find the latest release (currently **v1.3.0**).
+      </Step>
+      <Step title="Download the file for your platform">
+        Expand the **Assets** section and download the appropriate file:
+
+        | Platform | File |
+        |----------|------|
+        | Windows | `Microwave-Man-Windows.zip` (contains `.exe`) |
+        | Linux | `Microwave-Man-Linux.zip` (contains `.x86_64`) |
+        | macOS | `Microwave-Man-MacOS.zip` |
+      </Step>
+      <Step title="Extract the archive">
+        Unzip the downloaded file. On Linux, you may also need to mark the binary as executable:
+
+        ```bash
+        chmod +x Microwave-Man-Linux.x86_64
+        ```
+      </Step>
+      <Step title="Launch the game">
+        - **Windows**: double-click the `.exe` file
+        - **Linux**: run `./Microwave-Man-Linux.x86_64` in your terminal, or double-click it in your file manager
+        - **macOS**: open the `.zip` and launch the resulting application
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Flathub (Linux)">
+    Linux users can install Microwave Man from [Flathub](https://flathub.org/en/apps/dev.project516.titledgames.microwave-man) as a Flatpak. This keeps the game sandboxed and makes updates easy through your software centre or the Flatpak CLI.
+
+    <Steps>
+      <Step title="Add the Flathub remote (if not already added)">
+        ```bash
+        flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+        ```
+      </Step>
+      <Step title="Install Microwave Man">
+        ```bash
+        flatpak install flathub dev.project516.titledgames.microwave-man
+        ```
+      </Step>
+      <Step title="Run the game">
+        ```bash
+        flatpak run dev.project516.titledgames.microwave-man
+        ```
+
+        You can also launch it from your desktop environment's application launcher after installation.
+      </Step>
+    </Steps>
+
+    Visit the [Flathub listing](https://flathub.org/en/apps/dev.project516.titledgames.microwave-man) to read reviews, check the version available, and install through a graphical software centre such as GNOME Software or KDE Discover.
+  </Tab>
+  <Tab title="Play in browser">
+    The web version of Microwave Man is built with Godot's HTML5 export and deployed to GitHub Pages. No download, account, or installation is required.
+
+    Open the game at:
+
+    **[titledgames.github.io/microwave-man](https://titledgames.github.io/microwave-man/)**
+
+    The game runs directly in any modern desktop browser. Allow a moment for the Godot engine and assets to load on first visit — subsequent visits are faster thanks to browser caching.
+
+    <Info>
+      The web version may not support all platform-specific features such as Discord Rich Presence. For the full experience, use a native download or Flathub install.
+    </Info>
+  </Tab>
+</Tabs>
+
+<Tip>
+  The downloaded native binary delivers the best performance and the most complete feature set, including Discord Rich Presence. If you have a choice, prefer the download or Flathub version over the web build for smoother gameplay.
+</Tip>
+
+## What to do next
+
+Once the game is running, the main menu presents three options: **Play**, **Extras**, and **Quit**. Select **Play** to start climbing. Head to the [controls reference](/gameplay/controls) if you want to review the keyboard layout before you begin.

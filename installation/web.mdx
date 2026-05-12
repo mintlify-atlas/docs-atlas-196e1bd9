@@ -1,0 +1,37 @@
+---
+title: 'Play Microwave Man in the Browser — No Download'
+description: 'The web version of Microwave Man runs directly in your browser with no download required. Stable builds are served from GitHub Pages on every release.'
+keywords: ['web', 'browser', 'play online', 'github pages', 'beta', 'pre-release']
+---
+
+Microwave Man has a web build that runs directly in your browser — no download, installation, or account required. The build is deployed to GitHub Pages automatically by the CI pipeline on every stable release and is available at [https://titledgames.github.io/microwave-man](https://titledgames.github.io/microwave-man).
+
+## Release channels
+
+The CI pipeline publishes two channels on the `gh-pages` branch:
+
+| Channel | URL | When it updates |
+|---|---|---|
+| Stable | `https://titledgames.github.io/microwave-man` | Every stable release (e.g. `1.3.0`) |
+| Beta | `https://titledgames.github.io/microwave-man/beta` | Every pre-release (e.g. `1.3.0.20260106.1`) |
+
+Stable releases follow standard semver (three dot-separated components). Pre-releases have additional dot components appended by the build date and run number.
+
+<Tip>
+If you want to try new features before they reach a stable release, open the beta channel at [https://titledgames.github.io/microwave-man/beta](https://titledgames.github.io/microwave-man/beta). Builds there are updated more frequently but may contain bugs or incomplete content.
+</Tip>
+
+## Limitations of the web version
+
+<Note>
+The web build does not include the Discord RPC addon. The `discord-rpc-gd` native binaries and extension descriptor are stripped from the web export via the export filter:
+
+```
+res://addons/discord-rpc-gd/bin/*
+res://addons/discord-rpc-gd/*.gdextension
+```
+
+All other game content is identical to the downloadable release.
+</Note>
+
+Browser-based WebGL rendering and audio have higher overhead than native execution. For the best performance and full feature support — including Discord Rich Presence — download the native build for your platform. See [GitHub Releases](/installation/releases) for pre-built binaries for Windows, Linux, and macOS.

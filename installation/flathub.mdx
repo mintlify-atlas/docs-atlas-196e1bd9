@@ -1,0 +1,58 @@
+---
+title: 'Install Microwave Man on Linux Using Flatpak'
+description: 'Flathub is the recommended way to install Microwave Man on Linux. It provides automatic updates, sandboxing, and works across all major distributions.'
+keywords: ['flathub', 'flatpak', 'linux', 'install', 'gnome software', 'kde discover']
+---
+
+Flathub is the preferred installation method for Linux users. It works across virtually all Linux distributions, keeps the game up to date automatically, and runs the application in a sandboxed environment. The Microwave Man listing is available at [https://flathub.org/en/apps/dev.project516.titledgames.microwave-man](https://flathub.org/en/apps/dev.project516.titledgames.microwave-man).
+
+## Prerequisites
+
+Flatpak must be installed and the Flathub remote must be configured on your system. If you have not set this up yet, follow the instructions for your distribution at [https://flatpak.org/setup](https://flatpak.org/setup).
+
+## Installing and running
+
+<Steps>
+  <Step title="Install Microwave Man from Flathub">
+    Run the following command in your terminal:
+
+    <CodeGroup>
+
+    ```bash Install
+    flatpak install flathub dev.project516.titledgames.microwave-man
+    ```
+
+    </CodeGroup>
+
+    Flatpak will download and install the application along with any required runtime dependencies.
+  </Step>
+  <Step title="Launch the game">
+    Once installation is complete, start Microwave Man with:
+
+    <CodeGroup>
+
+    ```bash Run
+    flatpak run dev.project516.titledgames.microwave-man
+    ```
+
+    </CodeGroup>
+
+    You can also launch the game from your desktop environment's application launcher — it will appear as **Microwave Man** after installation.
+  </Step>
+</Steps>
+
+## Updates
+
+Flatpak delivers updates automatically when you run `flatpak update` (or through your system's software manager). You do not need to manually download new releases — the latest stable version will be applied the next time you update.
+
+```bash
+flatpak update dev.project516.titledgames.microwave-man
+```
+
+<Tip>
+If you prefer a graphical interface, you can install and manage Microwave Man through **GNOME Software** or **KDE Discover** instead of the command line. Search for "Microwave Man" in either application and click **Install**.
+</Tip>
+
+## Flathub manifest
+
+The Flatpak manifest for Microwave Man is maintained in a separate repository at [https://github.com/flathub/dev.project516.titledgames.microwave-man](https://github.com/flathub/dev.project516.titledgames.microwave-man). The App ID is `dev.project516.titledgames.microwave-man` and the desktop entry is `dev.project516.titledgames.microwave-man.desktop`.

@@ -1,0 +1,55 @@
+{
+  "projectType": "general",
+  "projectName": "Microwave Man",
+  "projectDescription": "A 2D platformer game built with Godot 4 where you play as Microwave Man, climbing levels and collecting items, available on Linux, Windows, macOS, Web, and Flathub.",
+  "theme": "almond",
+  "primaryColor": "#fb9251",
+  "lightColor": "#fccca4",
+  "darkColor": null,
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": ["introduction", "playing-the-game"]
+      },
+      {
+        "group": "Gameplay",
+        "pages": ["gameplay/controls", "gameplay/mechanics", "gameplay/levels"]
+      },
+      {
+        "group": "Installation",
+        "pages": ["installation/releases", "installation/flathub", "installation/web"]
+      },
+      {
+        "group": "Development",
+        "pages": ["development/project-structure", "development/building", "development/contributing"]
+      },
+      {
+        "group": "Changelog",
+        "pages": ["changelog"]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "2D platformer with physics-based movement (jump, run, gravity)",
+    "Coin/item collection with animations and sound effects",
+    "Discord Rich Presence integration showing game status",
+    "Multi-platform support: Windows, Linux, macOS, Web, Android, iOS",
+    "Flathub distribution for Linux users",
+    "Automated CI/CD pipeline exporting to all platforms on release",
+    "Web playable version deployed to GitHub Pages"
+  ],
+  "publicApiSurface": [
+    "player.gd: start(pos) — spawn player at position",
+    "player.gd: hide_player() — hide and disable player hitbox",
+    "player.gd: play_collect_animation() — trigger coin collect animation",
+    "hud.gd: show_message(text) — display HUD message",
+    "hud.gd: show_game_over() — show game over sequence",
+    "hud.gd: update_score(score) — update score display",
+    "game_state.gd: restart_game (signal) — emitted to reset game state",
+    "main.gd: new_game() — initialize a new game session",
+    "main.gd: game_over() — trigger game over flow",
+    "coin.gd: _on_body_entered(body) — handle player collecting a coin",
+    "end.gd: _on_body_entered(body) — handle player reaching the end zone"
+  ]
+}
